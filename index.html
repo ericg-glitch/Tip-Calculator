@@ -1,0 +1,40 @@
+<!-- Setup: 
+
+Project 2-2: Tip Calculator
+
+Create an app that calculates a tip amount and total given the cost of a meal and tip percent. Then, display the information as shown below.
+
+Specifications
+
+The app should get the meal cost and a tip percent from the user.
+The app should display the meal cost provided by the user, the tip percent provided by the user, the calculated tip amount, and the calculated total cost as shown above.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <script>
+        "use strict";
+        // get the meal cost and tip percent from the user
+        const meal = parseFloat(prompt("Enter cost of meal:"));
+        const tip = parseFloat(prompt("Enter tip percent:"));
+
+        // calculate the tip amount and total cost
+        const tipAmount = meal * (tip / 100);
+        const totalCost = meal + tipAmount;
+
+        // display the results to the user (round to 2 decimal places)
+        let response = `Meal Cost: $${meal.toFixed(2)}\n`;
+        response += `Tip Percent: ${tip}%\n`;
+        response += `Tip Amount: $${tipAmount.toFixed(2)}\n`;
+        response += `Total Cost: $${totalCost.toFixed(2)}`;
+
+        alert(response);
+    </script>
+</body>
+</html>
